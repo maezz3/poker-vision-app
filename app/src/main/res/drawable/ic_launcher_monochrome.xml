@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Монохромная версия для тематических иконок Android 13+. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M39,30.5 H30.5 V39 M69,30.5 H77.5 V39 M30.5,69 V77.5 H39 M77.5,69 V77.5 H69"
+        android:strokeColor="#FF000000"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:strokeWidth="2.3" />
+
+    <group
+        android:rotation="-13"
+        android:translateX="47.2"
+        android:translateY="55">
+        <path
+            android:fillColor="#00000000"
+            android:pathData="M-8.85,-19.75 H8.85 A4.4,4.4 0 0 1 13.25,-15.35 V15.35 A4.4,4.4 0 0 1 8.85,19.75 H-8.85 A4.4,4.4 0 0 1 -13.25,15.35 V-15.35 A4.4,4.4 0 0 1 -8.85,-19.75 Z"
+            android:strokeColor="#FF000000"
+            android:strokeWidth="2" />
+    </group>
+
+    <group
+        android:rotation="11"
+        android:translateX="60.8"
+        android:translateY="55">
+        <path
+            android:fillColor="#00000000"
+            android:pathData="M-8.85,-19.75 H8.85 A4.4,4.4 0 0 1 13.25,-15.35 V15.35 A4.4,4.4 0 0 1 8.85,19.75 H-8.85 A4.4,4.4 0 0 1 -13.25,15.35 V-15.35 A4.4,4.4 0 0 1 -8.85,-19.75 Z"
+            android:strokeColor="#FF000000"
+            android:strokeWidth="2" />
+        <path
+            android:fillColor="#00000000"
+            android:pathData="M0,-5.3 A5.3,5.3 0 1 1 0,5.3 A5.3,5.3 0 1 1 0,-5.3 Z"
+            android:strokeColor="#FF000000"
+            android:strokeWidth="1.5" />
+        <group
+            android:pivotX="12"
+            android:pivotY="12"
+            android:scaleX="0.42"
+            android:scaleY="0.42"
+            android:translateX="-12"
+            android:translateY="-12">
+            <path
+                android:fillColor="#FF000000"
+                android:pathData="M11.327 2.26a1395 1395 0 0 0-4.923 4.504c-.626.6-1.212 1.21-1.774 1.843a6.53 6.53 0 0 0-.314 8.245l.14.177c1.012 1.205 2.561 1.755 4.055 1.574l.246-.037l-.706 2.118A1 1 0 0 0 9 22h6l.118-.007a1 1 0 0 0 .83-1.31l-.688-2.065l.104.02c1.589.25 3.262-.387 4.32-1.785a6.53 6.53 0 0 0-.311-8.243a32 32 0 0 0-1.76-1.83l-4.938-4.518a1 1 0 0 0-1.348-.001z" />
+        </group>
+    </group>
+</vector>

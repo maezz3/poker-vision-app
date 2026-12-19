@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Совпадает с фоном тёмной темы Compose (Theme.kt) для системной тёмной темы. -->
+    <color name="window_background">#101513</color>
+</resources>

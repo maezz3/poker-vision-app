@@ -1,0 +1,32 @@
+# Gradle и локальные артефакты сборки
+.gradle/
+.kotlin/
+build/
+**/build/
+captures/
+.cxx/
+.externalNativeBuild/
+
+# Android Studio / IntelliJ IDEA
+.idea/
+*.iml
+*.ipr
+*.iws
+local.properties
+/app/local.properties
+# Локальные критерии Gradle Daemon JVM, которые генерирует Android Studio
+gradle/gradle-daemon-jvm.properties
+
+# Результаты сборки и подписи
+*.apk
+*.aab
+*.ap_
+*.dex
+*.class
+*.keystore
+*.jks
+
+# Прочее
+.DS_Store
+Thumbs.db
+*.log

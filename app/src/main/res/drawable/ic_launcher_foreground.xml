@@ -1,0 +1,95 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Иконка приложения: веер из двух рубашек карт в уголках видоискателя. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Уголки видоискателя (рамка распознавания) -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M39,30.5 H30.5 V39 M69,30.5 H77.5 V39 M30.5,69 V77.5 H39 M77.5,69 V77.5 H69"
+        android:strokeColor="#8FD5B8"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:strokeWidth="2.3" />
+
+    <!-- Левая рубашка карты -->
+    <group
+        android:rotation="-13"
+        android:translateX="47.2"
+        android:translateY="55">
+        <path
+            android:fillColor="#33000000"
+            android:pathData="M-7.75,-17.75 H9.95 A4.4,4.4 0 0 1 14.35,-13.35 V17.35 A4.4,4.4 0 0 1 9.95,21.75 H-7.75 A4.4,4.4 0 0 1 -12.15,17.35 V-13.35 A4.4,4.4 0 0 1 -7.75,-17.75 Z" />
+        <path
+            android:fillColor="#FFFEFA"
+            android:pathData="M-8.85,-19.75 H8.85 A4.4,4.4 0 0 1 13.25,-15.35 V15.35 A4.4,4.4 0 0 1 8.85,19.75 H-8.85 A4.4,4.4 0 0 1 -13.25,15.35 V-15.35 A4.4,4.4 0 0 1 -8.85,-19.75 Z" />
+        <path
+            android:fillColor="#00000000"
+            android:pathData="M-8.35,-17.55 H8.35 A2.7,2.7 0 0 1 11.05,-14.85 V14.85 A2.7,2.7 0 0 1 8.35,17.55 H-8.35 A2.7,2.7 0 0 1 -11.05,14.85 V-14.85 A2.7,2.7 0 0 1 -8.35,-17.55 Z"
+            android:strokeColor="#B9D8CC"
+            android:strokeWidth="0.8" />
+        <clip-path
+            android:pathData="M-7.95,-16.65 H7.95 A2.2,2.2 0 0 1 10.15,-14.45 V14.45 A2.2,2.2 0 0 1 7.95,16.65 H-7.95 A2.2,2.2 0 0 1 -10.15,14.45 V-14.45 A2.2,2.2 0 0 1 -7.95,-16.65 Z" />
+        <path
+            android:fillColor="#00000000"
+            android:pathData="M-48,-18 L-12,18 M-43,-18 L-7,18 M-38,-18 L-2,18 M-33,-18 L3,18 M-28,-18 L8,18 M-23,-18 L13,18 M-18,-18 L18,18 M-13,-18 L23,18 M-8,-18 L28,18 M-3,-18 L33,18 M2,-18 L38,18 M7,-18 L43,18 M12,-18 L48,18 M-12,-18 L-48,18 M-7,-18 L-43,18 M-2,-18 L-38,18 M3,-18 L-33,18 M8,-18 L-28,18 M13,-18 L-23,18 M18,-18 L-18,18 M23,-18 L-13,18 M28,-18 L-8,18 M33,-18 L-3,18 M38,-18 L2,18 M43,-18 L7,18 M48,-18 L12,18"
+            android:strokeColor="#231B5E49"
+            android:strokeWidth="0.55" />
+        <path
+            android:fillColor="#1B5E49"
+            android:pathData="M0,-5.3 A5.3,5.3 0 1 1 0,5.3 A5.3,5.3 0 1 1 0,-5.3 Z" />
+        <group
+            android:pivotX="12"
+            android:pivotY="12"
+            android:scaleX="0.42"
+            android:scaleY="0.42"
+            android:translateX="-12"
+            android:translateY="-12">
+            <path
+                android:fillColor="#FFFEFA"
+                android:pathData="M11.327 2.26a1395 1395 0 0 0-4.923 4.504c-.626.6-1.212 1.21-1.774 1.843a6.53 6.53 0 0 0-.314 8.245l.14.177c1.012 1.205 2.561 1.755 4.055 1.574l.246-.037l-.706 2.118A1 1 0 0 0 9 22h6l.118-.007a1 1 0 0 0 .83-1.31l-.688-2.065l.104.02c1.589.25 3.262-.387 4.32-1.785a6.53 6.53 0 0 0-.311-8.243a32 32 0 0 0-1.76-1.83l-4.938-4.518a1 1 0 0 0-1.348-.001z" />
+        </group>
+    </group>
+
+    <!-- Правая рубашка карты (поверх левой) -->
+    <group
+        android:rotation="11"
+        android:translateX="60.8"
+        android:translateY="55">
+        <path
+            android:fillColor="#33000000"
+            android:pathData="M-7.75,-17.75 H9.95 A4.4,4.4 0 0 1 14.35,-13.35 V17.35 A4.4,4.4 0 0 1 9.95,21.75 H-7.75 A4.4,4.4 0 0 1 -12.15,17.35 V-13.35 A4.4,4.4 0 0 1 -7.75,-17.75 Z" />
+        <path
+            android:fillColor="#FFFEFA"
+            android:pathData="M-8.85,-19.75 H8.85 A4.4,4.4 0 0 1 13.25,-15.35 V15.35 A4.4,4.4 0 0 1 8.85,19.75 H-8.85 A4.4,4.4 0 0 1 -13.25,15.35 V-15.35 A4.4,4.4 0 0 1 -8.85,-19.75 Z" />
+        <path
+            android:fillColor="#00000000"
+            android:pathData="M-8.35,-17.55 H8.35 A2.7,2.7 0 0 1 11.05,-14.85 V14.85 A2.7,2.7 0 0 1 8.35,17.55 H-8.35 A2.7,2.7 0 0 1 -11.05,14.85 V-14.85 A2.7,2.7 0 0 1 -8.35,-17.55 Z"
+            android:strokeColor="#B9D8CC"
+            android:strokeWidth="0.8" />
+        <clip-path
+            android:pathData="M-7.95,-16.65 H7.95 A2.2,2.2 0 0 1 10.15,-14.45 V14.45 A2.2,2.2 0 0 1 7.95,16.65 H-7.95 A2.2,2.2 0 0 1 -10.15,14.45 V-14.45 A2.2,2.2 0 0 1 -7.95,-16.65 Z" />
+        <path
+            android:fillColor="#00000000"
+            android:pathData="M-48,-18 L-12,18 M-43,-18 L-7,18 M-38,-18 L-2,18 M-33,-18 L3,18 M-28,-18 L8,18 M-23,-18 L13,18 M-18,-18 L18,18 M-13,-18 L23,18 M-8,-18 L28,18 M-3,-18 L33,18 M2,-18 L38,18 M7,-18 L43,18 M12,-18 L48,18 M-12,-18 L-48,18 M-7,-18 L-43,18 M-2,-18 L-38,18 M3,-18 L-33,18 M8,-18 L-28,18 M13,-18 L-23,18 M18,-18 L-18,18 M23,-18 L-13,18 M28,-18 L-8,18 M33,-18 L-3,18 M38,-18 L2,18 M43,-18 L7,18 M48,-18 L12,18"
+            android:strokeColor="#231B5E49"
+            android:strokeWidth="0.55" />
+        <path
+            android:fillColor="#1B5E49"
+            android:pathData="M0,-5.3 A5.3,5.3 0 1 1 0,5.3 A5.3,5.3 0 1 1 0,-5.3 Z" />
+        <group
+            android:pivotX="12"
+            android:pivotY="12"
+            android:scaleX="0.42"
+            android:scaleY="0.42"
+            android:translateX="-12"
+            android:translateY="-12">
+            <path
+                android:fillColor="#FFFEFA"
+                android:pathData="M11.327 2.26a1395 1395 0 0 0-4.923 4.504c-.626.6-1.212 1.21-1.774 1.843a6.53 6.53 0 0 0-.314 8.245l.14.177c1.012 1.205 2.561 1.755 4.055 1.574l.246-.037l-.706 2.118A1 1 0 0 0 9 22h6l.118-.007a1 1 0 0 0 .83-1.31l-.688-2.065l.104.02c1.589.25 3.262-.387 4.32-1.785a6.53 6.53 0 0 0-.311-8.243a32 32 0 0 0-1.76-1.83l-4.938-4.518a1 1 0 0 0-1.348-.001z" />
+        </group>
+    </group>
+</vector>
