@@ -17,6 +17,8 @@
 ![TensorFlow Lite](https://img.shields.io/badge/TensorFlow%20Lite-2.16-FF6F00?logo=tensorflow&logoColor=white)
 ![Tests](https://img.shields.io/badge/tests-132%20JVM%20%7C%2014%20instrumented-1B5E49)
 
+[![Скачать APK](https://img.shields.io/badge/%D0%A1%D0%BA%D0%B0%D1%87%D0%B0%D1%82%D1%8C-APK%20v1.0.0%20%C2%B7%20demo-1B5E49?logo=android&logoColor=white)](https://github.com/maezz3/poker-vision-app/releases/latest)
+
 ## Возможности
 
 - **Распознавание карт по камере** — YOLOv8n (52 класса) в формате TFLite, обучена на реальных
@@ -84,8 +86,13 @@ Recall 0.961, mAP50 0.979, mAP50-95 0.959**.
 
 ## Как запустить
 
-Нужны Android Studio Rabbit 3+ (или JDK 17+ и Android SDK Platform 37 с Build-Tools 36.0.0),
-устройство или эмулятор с Android 7.0+ и камерой.
+**Быстрее всего — скачать готовый APK** в разделе
+[Releases](https://github.com/maezz3/poker-vision-app/releases/latest): это демо-сборка с
+debug-подписью для Android 7.0+, которую можно установить на телефон, разрешив установку из
+неизвестных источников.
+
+Собрать самостоятельно: нужны Android Studio Rabbit 3+ (или JDK 17+ и Android SDK Platform 37
+с Build-Tools 36.0.0), устройство или эмулятор с Android 7.0+ и камерой.
 
 ```bash
 ./gradlew assembleDebug          # debug-APK
